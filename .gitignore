@@ -1,0 +1,18 @@
+# Host dependencies and temporary development links
+/node_modules/
+
+# Runtime state (relative to a host started here)
+/.dsh-independent-coordinator/
+tasks*.json
+tasks*.json.tmp
+
+# Test scratch and local evidence
+/.test-tmp/
+/test-results/
+/coverage/
+*.log
+*.tgz
+.env
+.env.*
+.DS_Store
+Thumbs.db

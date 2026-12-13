@@ -1,0 +1,5 @@
+- insert:
+    - id: local-independent-coordinator
+      name: '@local/dsh-independent-coordinator'
+      config:
+        stateFile: '.dsh-independent-coordinator/tasks.json'

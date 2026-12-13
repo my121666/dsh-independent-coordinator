@@ -1,0 +1,13 @@
+{
+  "name": "@local/dsh-independent-coordinator",
+  "version": "0.5.0",
+  "private": true,
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/my121666/dsh-independent-coordinator.git" },
+  "type": "module",
+  "description": "Dispatch tasks to independent persistent DSH root sessions and return committed turn results.",
+  "exports": { ".": "./index.js", "./client": "./client.js", "./locale/*.json": "./locale/*.json", "./icon": "./icon.svg" },
+  "files": ["index.js", "client.js", "smoke-test.mjs", "lifecycle-test.mjs", "panel-test.mjs", "cordis.patch.yml", "locale", "icon.svg", "README.md", "CHANGELOG.md", "VERIFICATION.md"],
+  "scripts": { "test": "node smoke-test.mjs && node lifecycle-test.mjs && node panel-test.mjs" },
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" }, "client": { "platform": "web", "immediately": true, "inject": ["@deepseek-ai/dsh-client-ui-conversation", "@deepseek-ai/dsh-client-ui-workspace", "@deepseek-ai/dsh-client-ui-session", "@deepseek-ai/dsh-client-ui-commands"] } }
+}
